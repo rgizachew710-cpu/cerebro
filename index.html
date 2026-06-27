@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="CEREBRO-LOGIC research website: a futuristic presentation of non-invasive continuous intracranial pressure monitoring."
+    />
+    <title>CEREBRO-LOGIC | Non-Invasive ICP Monitoring</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="signal-canvas" aria-hidden="true"></canvas>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="CEREBRO-LOGIC home">
+        <span class="brand-mark"></span>
+        <span>CEREBRO-LOGIC</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#problem">Problem</a>
+        <a href="#solution">System</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="#paper">Paper</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Non-invasive continuous ICP monitoring</p>
+          <h1>CEREBRO-LOGIC</h1>
+          <p class="hero-lead">
+            A research-driven platform designed to estimate intracranial pressure
+            through acoustic wave propagation, piezoelectric sensing, and signal
+            intelligence without drilling into the skull.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#solution">Explore the system</a>
+            <a class="button ghost" href="#paper">Read the full paper</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="head-system" aria-label="Animated signal traveling through the skull">
+            <div class="halo halo-one"></div>
+            <div class="halo halo-two"></div>
+            <div class="skull-ring"></div>
+            <div class="brain-core">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="sensor sensor-left">TX</div>
+            <div class="sensor sensor-right">RX</div>
+            <div class="wave wave-one"></div>
+            <div class="wave wave-two"></div>
+            <div class="wave wave-three"></div>
+          </div>
+        </div>
+        <div class="hero-metrics reveal">
+          <article>
+            <strong>50%</strong>
+            <span>reported mortality for sustained elevated ICP after spontaneous intracerebral hemorrhage</span>
+          </article>
+          <article>
+            <strong>6</strong>
+            <span>signal features analyzed together for a stronger pressure fingerprint</span>
+          </article>
+          <article>
+            <strong>0</strong>
+            <span>skull entry required for the proposed monitoring approach</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="problem">
+        <div class="section-copy reveal">
+          <p class="eyebrow">The bottleneck</p>
+          <h2>The skull has no room to negotiate.</h2>
+          <p>
+            The Monro-Kellie Doctrine defines the conflict: brain tissue, CSF,
+            and intracranial blood must share a fixed cranial volume. When a new
+            volume load appears, pressure rises, vessels compress, perfusion
+            falls, and herniation can follow.
+          </p>
+        </div>
+        <div class="volume-stack reveal" aria-label="Monro-Kellie volume composition">
+          <div class="volume brain"><span>Brain tissue</span><b>80%</b></div>
+          <div class="volume csf"><span>CSF</span><b>10%</b></div>
+          <div class="volume blood"><span>Blood volume</span><b>10%</b></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Current medicine dilemma</p>
+          <h2>Accurate but dangerous, or safe but unreliable.</h2>
+        </div>
+        <div class="dilemma-grid">
+          <article class="dilemma-card hot reveal">
+            <span class="card-index">01</span>
+            <h3>Invasive gold standard</h3>
+            <p>Direct catheters deliver precision but require drilling, specialist labor, infection control, and single-use sensor hardware.</p>
+            <ul>
+              <li>Skull entry required</li>
+              <li>Infection and bleeding risk</li>
+              <li>Localized data only</li>
+            </ul>
+          </article>
+          <article class="dilemma-card cool reveal">
+            <span class="card-index">02</span>
+            <h3>Non-invasive alternatives</h3>
+            <p>TCD and ONSD ultrasound reduce procedural danger but remain operator-dependent and intermittent.</p>
+            <ul>
+              <li>Probe angle sensitivity</li>
+              <li>Snapshot measurements</li>
+              <li>Not trusted for continuous care</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="solution">
+        <div class="section-heading reveal">
+          <p class="eyebrow">The CEREBRO-LOGIC answer</p>
+          <h2>Pressure becomes a readable acoustic signature.</h2>
+          <p>
+            A transmitting piezo actuator sends controlled mechanical waves
+            through the temporal region. A receiving piezo sensor captures the
+            changed waveform. Software converts the received signal into a
+            pressure estimate and continuously corrects for noise, anatomy, and
+            temperature.
+          </p>
+        </div>
+        <div class="orbit-system reveal">
+          <div class="orbit-center">
+            <strong>ICP</strong>
+            <span>mmHg estimate</span>
+          </div>
+          <article style="--angle: 0deg"><b>Resonance</b><span>peak shift</span></article>
+          <article style="--angle: 60deg"><b>Attenuation</b><span>energy loss</span></article>
+          <article style="--angle: 120deg"><b>Damping</b><span>decay rate</span></article>
+          <article style="--angle: 180deg"><b>Phase</b><span>time delay</span></article>
+          <article style="--angle: 240deg"><b>Velocity</b><span>wave speed</span></article>
+          <article style="--angle: 300deg"><b>Curve</b><span>profile shape</span></article>
+        </div>
+      </section>
+
+      <section class="section split">
+        <div class="cost-panel reveal">
+          <h2>Cost logic</h2>
+          <div class="bar-row">
+            <span>Reusable drill amortized</span>
+            <div class="bar"><i style="width: 2%"></i></div>
+            <b>$10</b>
+          </div>
+          <div class="bar-row">
+            <span>Disposable drill kit</span>
+            <div class="bar"><i style="width: 58%"></i></div>
+            <b>$350</b>
+          </div>
+          <div class="bar-row">
+            <span>Single-use monitor catheter</span>
+            <div class="bar"><i style="width: 100%"></i></div>
+            <b>$600</b>
+          </div>
+        </div>
+        <div class="section-copy reveal">
+          <p class="eyebrow">The financial disparity</p>
+          <h2>The treatment tool can be cheaper than the diagnostic sensor.</h2>
+          <p>
+            The paper argues that the true systemic failure is monitoring:
+            recurring single-use diagnostic hardware can cost far more per
+            patient than reusable intervention equipment amortized across
+            thousands of procedures.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="pipeline">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Signal intelligence</p>
+          <h2>From vibration to bedside pressure trend.</h2>
+        </div>
+        <div class="pipeline">
+          <article class="reveal"><span>01</span><h3>Actuate</h3><p>Generate a stable tone or sweep through a temporal piezo transducer.</p></article>
+          <article class="reveal"><span>02</span><h3>Transmit</h3><p>Mechanical waves cross scalp, skull, CSF, and compressed tissue.</p></article>
+          <article class="reveal"><span>03</span><h3>Receive</h3><p>A second piezo sensor converts the altered wave into raw voltage.</p></article>
+          <article class="reveal"><span>04</span><h3>Condition</h3><p>EMA filtering, baseline deviation, and logarithmic scoring stabilize the stream.</p></article>
+          <article class="reveal"><span>05</span><h3>Correct</h3><p>Thermal drift, ICU vibration, and anatomy are compensated with extra channels.</p></article>
+          <article class="reveal"><span>06</span><h3>Report</h3><p>The app displays ICP trend, signal quality, battery, device state, and alerts.</p></article>
+        </div>
+      </section>
+
+      <section class="section gallery-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Source visuals</p>
+          <h2>All embedded images from the research document.</h2>
+        </div>
+        <div class="image-gallery" id="image-gallery"></div>
+      </section>
+
+      <section class="section future">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Future development</p>
+          <h2>From proof-of-concept to wearable clinical platform.</h2>
+        </div>
+        <div class="future-grid">
+          <article class="reveal"><h3>Wearable headband</h3><p>Lightweight silicone housing with actuator, receiver, and coupling gel interface.</p></article>
+          <article class="reveal"><h3>Custom PCB</h3><p>Piezo driver, conditioning circuits, power management, battery, and ESP32.</p></article>
+          <article class="reveal"><h3>BLE mobile app</h3><p>Real-time ICP trends, signal quality, device status, battery, and risk alerts.</p></article>
+          <article class="reveal"><h3>Clinical validation</h3><p>Bench and clinical comparisons against invasive gold-standard monitoring.</p></article>
+        </div>
+      </section>
+
+      <section class="section paper-section" id="paper">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Complete extracted paper</p>
+          <h2>Every written block from CEREBRO.docx is included below.</h2>
+          <p>
+            This section is generated from the original document content JSON so
+            the website preserves the full research text and table.
+          </p>
+        </div>
+        <div class="paper-tools reveal">
+          <label for="paper-search">Search paper</label>
+          <input id="paper-search" type="search" placeholder="Search ICP, piezo, damping, cost..." />
+        </div>
+        <article class="paper-body reveal" id="paper-body" aria-live="polite">
+          <p>Loading research paper...</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <strong>CEREBRO-LOGIC</strong>
+      <span>Research website prepared for GitHub and Render static deployment.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: cerebro-logic
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
